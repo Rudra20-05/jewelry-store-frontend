@@ -1,0 +1,96 @@
+.header {
+    height: 28vw; /* Reduced height for a better appearance */
+    margin: 30px auto;
+    background: url('/header_img.jpg') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 90%; /* Adds gap from both left and right */
+    height: 70vh;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Darker overlay for better readability */
+}
+
+/* Adding a dark overlay */
+.header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+    z-index: 1;
+}
+
+.header-content {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1vw;
+    max-width: 45%;
+    bottom: 10%;
+    left: 3vw;
+    z-index: 2; /* Ensure text is above the overlay */
+    animation: fadeIn 3s ease-in-out; /* Fade-in animation */
+}
+
+.header-content h2 {
+    font-weight: bold;
+    color: white;
+    font-size: max(3.5vw, 24px);
+    margin-bottom: 10px;
+}
+
+.header-content p {
+    color: white;
+    font-size: max(1.2vw, 18px);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.header-content button {
+    background-color: #ff6200;
+    color: white;
+    font-size: 1.2vw;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-content button:hover {
+    background-color: #e05500;
+}
+
+@media(max-width:1050px){
+    
+    .header-content{
+        max-width: 45%;
+    }
+}
+
+@media(max-width:750px){
+   
+    .header-content{
+        max-width: 65%;
+    }
+    .header-content p{
+        display: none;
+    }
+    .header-content button{
+        padding: 2vw 4vw;
+    }
+}

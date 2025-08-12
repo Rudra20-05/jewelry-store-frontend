@@ -1,0 +1,111 @@
+.place-order {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 5%;
+    background-color: #f9f9f9;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .place-order-left, .place-order-right {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .place-order-left .title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #333;
+  }
+  
+  .place-order-left input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  .place-order-left input:focus {
+    outline: none;
+    border-color: #ff5a5f;
+  }
+  
+  .multi-fields {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .multi-fields input {
+    flex: 1;
+  }
+  
+  /* Cart Totals Section */
+  .cart-total {
+    padding: 20px;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    background-color: #fff;
+  }
+  
+  .cart-total h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #222;
+  }
+  
+  .cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-size: 16px;
+  }
+  
+  .cart-total-details b {
+    font-weight: 600;
+    color: #111;
+  }
+  
+  .cart-total hr {
+    margin: 14px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+  }
+  
+  .cart-total button {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff5a5f;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 20px;
+  }
+  
+  .cart-total button:hover {
+    background-color: #e0474d;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .place-order {
+      flex-direction: column;
+      padding: 20px;
+    }
+  
+    .multi-fields {
+      flex-direction: column;
+    }
+  }
+  

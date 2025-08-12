@@ -1,0 +1,37 @@
+.app-download {
+    background-color: #f8f8f8;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin: 40px auto;
+    max-width: 1000px;
+  }
+  
+  .app-download p {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.4;
+  }
+  
+  .app-download-platforms {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .app-download-platforms img {
+    width: 160px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .app-download-platforms img:hover {
+    transform: scale(1.05);
+  }
+  

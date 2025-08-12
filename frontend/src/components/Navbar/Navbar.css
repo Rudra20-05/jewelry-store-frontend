@@ -1,0 +1,114 @@
+.navbar {
+    padding: 20px 5%;  /* ✅ Add horizontal padding for equal spacing */
+    display: flex;
+    justify-content: space-between; /* ✅ Ensures equal spacing */
+    align-items: center;
+    width: 100%;
+}
+
+.navbar .logo {
+    width: 120px;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    gap: 40px; /* ✅ Increase spacing between menu items */
+    color: black;
+    font-size: 18px;
+    justify-content: center; /* ✅ Center aligns menu items */
+    flex: 1; /* ✅ Allows menu to take available space */
+    text-align: center;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-right button {
+    background: transparent;
+    font-size: 16px;
+    color: #49557e;
+    border: 1px solid tomato;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar-right button:hover {
+    background-color: #fff4f2;
+}
+
+.navbar-menu li {
+    cursor: pointer;
+    padding-bottom: 5px; /* ✅ Space for underline */
+    transition: border-bottom 0.2s ease-in-out;
+}
+
+.navbar-menu .active {
+    border-bottom: 3px solid tomato; /* ✅ Adds underline to active item */
+    font-weight: bold; /* (Optional) Makes active item bold */
+}
+
+.navbar-search-icon{
+    position: relative;
+}
+.navbar-search-icon .dot{
+    position: absolute;
+    min-height: 10px;
+    min-width: 10px;
+    background-color: tomato;
+    border-radius: 5px;
+    top: -8px;
+    right: -8px;
+}
+
+
+@media (max-width: 1050px) {
+    .navbar .logo {
+        width: 140px;
+
+    }
+    .navbar-menu{
+      gap: 20px; /* ✅ Decrease spacing for smaller screens */
+      font-size: 17px;
+    }
+    .navbar-right{
+      gap: 30px ;
+    }
+    .navbar-right img{
+      width: 22px;
+    }
+    .navbar-right button {
+        padding: 8px 25px; /* ✅ Adjust padding for smaller screens */
+    }
+  }  
+
+  @media (max-width: 900px) {
+    .navbar .logo {
+        width: 120px;
+
+    }
+    .navbar-menu{
+      gap: 15px; /* ✅ Decrease spacing for smaller screens */
+      font-size: 16px;
+    }
+    .navbar-right{
+      gap: 20px ;
+    }
+    .navbar-right img{
+      width: 20px;
+    }
+    .navbar-right button {
+        padding: 7px 20px; /* ✅ Adjust padding for smaller screens */
+        font-size: 15px;
+    }
+  }  
+
+  @media (max-width: 750px) {
+    
+    .navbar-menu{
+      display: none;
+    }}
